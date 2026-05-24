@@ -1,0 +1,15 @@
+print("=== HỆ THỐNG TIẾP NHẬN BỆNH ÁN ===")
+
+patient_name = input("Nhập họ và tên bệnh nhân: ")
+medical_record_id = input("Nhập mã bệnh án: ")
+department = input("Nhập khoa/phòng khám chỉ định: ")
+
+print()
+print("===================================")
+print("     PHIẾU KHÁM BỆNH ĐIỆN TỬ")
+print("===================================")
+print("Họ và tên bệnh nhân :", patient_name)
+print("Mã bệnh án          :", medical_record_id)
+print("Khoa/Phòng khám     :", department)
+print("Trạng thái          : Tiếp nhận thành công")
+print("===================================")
